@@ -1,0 +1,11 @@
+title: Teca
+description: Archivio documenti on-device per iPhone
+theme: jekyll-theme-cayman
+markdown: kramdown
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: true
+include:
+  - "*.md"
